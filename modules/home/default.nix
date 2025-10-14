@@ -1,9 +1,7 @@
 { ... }:
 {
   imports = [
-    ./docker.nix
     ./xdg-mimes.nix
-    #./browser.nix
     ./p10k/p10k.nix
     ./btop.nix                        # resouces monitor 
     ./alacritty.nix

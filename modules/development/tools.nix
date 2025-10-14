@@ -1,6 +1,6 @@
 { pkgs, ... }:
 {
-  enviroment.systemPackages = with pkgs; [
+  environment.systemPackages = with pkgs; [
     # Cloud
     k9s
     awscli2
