@@ -11,6 +11,9 @@ set $file "~/Pictures/Screenshots/Screenshot-$(date +'%H-%M-%S').png"
 # Terminal
 set $term kitty
 
+#
+exec swww-daemon &
+
 # Colors
 # class                 border  backgr. text    indicator child_border
 client.focused          #999999 #5f676a #999999 #999999   #999999
@@ -24,7 +27,8 @@ client.background       #ffffff
 default_border pixel 1
 
 # Wallpaper
-output * bg ~/Pictures/wallpapers/other/astronaut.jpg fill
+#output * bg ~/Pictures/wallpapers/other/astronaut.jpg fill
+exec swww ~/Pictures/wallpapers/other/astronaut.jpg
 
 # Key bindings
     # Start a terminal
@@ -85,10 +89,10 @@ output * bg ~/Pictures/wallpapers/other/astronaut.jpg fill
 # Media keys
 bindsym XF86AudioRaiseVolume exec swayosd-client --output-volume +10 --max-volume=100
 bindsym XF86AudioLowerVolume exec swayosd-client --output-volume -10
-# Brightness
 
-bindsym XF86MonBrightnessDown exec light -U 10
-bindsym XF86MonBrightnessUp exec light -A 10
+# Brightness
+bindsym XF86MonBrightnessDown exec brightnessctl s $(( $(brightnessctl g) + 6476.4))
+bindsym XF86MonBrightnessUp exec brightnessctl s $(( $(brightnessctl g) - 6476.4))
 
 # Volume
 bindsym XF86AudioMute exec 'pulsemixer --toggle-mute'
@@ -142,17 +146,21 @@ input "1:1:AT_Translated_Set_2_keyboard" {
     xkb_layout "us,sk"
 }
 
+
 # Waybar
 exec waybar &
+
+# Volume
+exec swayosd-server &
 
 # Startup
 assign [app_id="terminal1"] workspace number 2
 assign [app_id="qutebrowser"] workspace number 3
 assign [app_id="codium-url-handler"] workspace number 4
 
-exec alacritty --class "terminal1" &
-exec qutebrowser &
-exec codium --ozone-platform-hint=auto &
+#exec alacritty --class "terminal1" &
+#exec qutebrowser &
+#exec codium --ozone-platform-hint=auto &
 
 #Window rules
 for_window [app_id="com.github.finefindus.eyedropper"] floating enable

@@ -1,8 +1,8 @@
 { ... }:
 let
   custom = {
-    font = "Maple Mono";
-    font_size = "18px";
+    font = "Fanstaque Sans Mono";
+    font_size = "19px";
     font_weight = "bold";
     text_color = "#FBF1C7";
     background_0 = "#1D2021";
