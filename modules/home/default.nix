@@ -16,13 +16,14 @@
     ./lazygit.nix
     ./nix-search/nix-search.nix       # TUI to search nixpkgs
     ./nvim.nix                        # neovim editor
+    ./scripts/scripts.nix 
     ./rofi/rofi.nix                   # launcher
     ./ssh.nix                         # ssh config
     ./zsh  
     ./swaylock.nix                    # lock screen
     ./swayosd.nix                     # brightness / volume wiget
     ./swaync/swaync.nix               # notification deamonk
-    ./waybar
+    ./waybar/default.nix
     ./waypaper.nix
   ];
 }
