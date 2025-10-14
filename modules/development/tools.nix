@@ -10,5 +10,9 @@
 
     # Dev
     vscode
+    dotnet-ef
+    dotnet-runtime_9
+    yarn
+    pnpm
   ]
 }
