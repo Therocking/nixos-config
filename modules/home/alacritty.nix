@@ -1,0 +1,15 @@
+{ ... }:
+{
+  programs.alacritty = {
+    enable = true;
+    settings = {
+      font = {
+        normal = { family = "Fantasque Sans Mono"; style = "Regular"; };
+        bold = { family = "Fantasque Sans Mono"; style = "Bold"; };
+        italic = { family = "Fantasque Sans Mono"; style = "Italic"; };
+        bold_italic = { family = "Fantasque Sans Mono"; style = "Bold Italic"; };
+        size = 16;
+      };
+    };
+  };
+}
