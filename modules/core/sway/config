@@ -6,6 +6,8 @@ set $down j
 set $up k
 set $right l
 
+set $file "~/Pictures/Screenshots/Screenshot-$(date +'%H-%M-%S').png"
+
 # Terminal
 set $term alacritty
 
@@ -22,7 +24,7 @@ client.background       #ffffff
 default_border pixel 1
 
 # Wallpaper
-output * bg ../../../wallpapers/otherWallpaper/gruvbox/astronaut.jpg fill
+output * bg /etc/wallpapers/astronaut.jpg fill
 
 # Key bindings
     # Start a terminal
@@ -42,7 +44,7 @@ output * bg ../../../wallpapers/otherWallpaper/gruvbox/astronaut.jpg fill
     bindsym $mod+Shift+c reload
 
     # Screenshots
-    bindsym $mod+s exec grim  -g "$(slurp)" ~/Pictures/Screenshots/Screenshot-$(date +'%H:%M:%S.png')
+    bindsym $mod+s exec grim -g "$(slurp)" "$file" && wl-copy < "$file"
 
 
 # Moving around:
@@ -81,10 +83,10 @@ output * bg ../../../wallpapers/otherWallpaper/gruvbox/astronaut.jpg fill
     bindsym $mod+Shift+4 move container to workspace number 4
 
 # Media keys
-bindsym XF86AudioRaiseValume exec swayosd-client --output-volume +10 --max-volume=100
-bindsym XF86AudioLowerValume exec swayosd-client --output-volume -10
-
+bindsym XF86AudioRaiseVolume exec swayosd-client --output-volume +10 --max-volume=100
+bindsym XF86AudioLowerVolume exec swayosd-client --output-volume -10
 # Brightness
+
 bindsym XF86MonBrightnessDown exec light -U 10
 bindsym XF86MonBrightnessUp exec light -A 10
 
@@ -99,7 +101,7 @@ bindsym $mod+g exec wl-copy ""
     bindsym $mod+v splitv
 
     # Split horizontaly ||
-    bindsym $mod+h splith
+    #bindsym $mod+h splith
 
     bindsym $mod+t exec rofi -show drun
 
