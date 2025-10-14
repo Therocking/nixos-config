@@ -22,5 +22,7 @@
     ./swaylock.nix                    # lock screen
     ./swayosd.nix                     # brightness / volume wiget
     ./swaync/swaync.nix               # notification deamonk
+    ./waybar
+    #./waypaper.nix
   ];
 }

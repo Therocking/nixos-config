@@ -29,7 +29,7 @@ output * bg ../../../wallpapers/otherWallpaper/gruvbox/astronaut.jpg fill
     bindsym $mod+Return exec $term
 
     # Kill focused window
-    bindsym $mod+Shift+q kill
+    bindsym $mod+q kill
 
     # Drag floating windows by holding down $mod and left mouse button.
     # Resize them with right mouse button + $mod.
@@ -42,7 +42,7 @@ output * bg ../../../wallpapers/otherWallpaper/gruvbox/astronaut.jpg fill
     bindsym $mod+Shift+c reload
 
     # Screenshots
-    bindsym $mod+s exec grim  -g "$(slurp)" ~/Desktop/Pictures/Screenshots/Screenshot-$(date +'%H:%M:%S.png')
+    bindsym $mod+s exec grim  -g "$(slurp)" ~/Pictures/Screenshots/Screenshot-$(date +'%H:%M:%S.png')
 
 
 # Moving around:
@@ -81,6 +81,9 @@ output * bg ../../../wallpapers/otherWallpaper/gruvbox/astronaut.jpg fill
     bindsym $mod+Shift+4 move container to workspace number 4
 
 # Media keys
+bindsym XF86AudioRaiseValume exec swayosd-client --output-volume +10 --max-volume=100
+bindsym XF86AudioLowerValume exec swayosd-client --output-volume -10
+
 # Brightness
 bindsym XF86MonBrightnessDown exec light -U 10
 bindsym XF86MonBrightnessUp exec light -A 10
@@ -96,13 +99,17 @@ bindsym $mod+g exec wl-copy ""
     bindsym $mod+v splitv
 
     # Split horizontaly ||
-    #bindsym $mod+h splith
+    bindsym $mod+h splith
+
+    bindsym $mod+t exec rofi -show drun
 
     # Make the current focus fullscreen
     bindsym $mod+f fullscreen
 
     # Toggle the current focus between tiling and floating mode
     bindsym $mod+Shift+space floating toggle
+
+    bindsym $mod+l exec swaylock
 
 # Resizing containers:
 mode "resize" {
