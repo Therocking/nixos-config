@@ -9,7 +9,7 @@ set $right l
 set $file "~/Pictures/Screenshots/Screenshot-$(date +'%H-%M-%S').png"
 
 # Terminal
-set $term alacritty
+set $term kitty
 
 # Colors
 # class                 border  backgr. text    indicator child_border
@@ -24,7 +24,7 @@ client.background       #ffffff
 default_border pixel 1
 
 # Wallpaper
-output * bg /etc/wallpapers/astronaut.jpg fill
+output * bg ~/Pictures/wallpapers/other/astronaut.jpg fill
 
 # Key bindings
     # Start a terminal
@@ -111,8 +111,8 @@ bindsym $mod+g exec wl-copy ""
     # Toggle the current focus between tiling and floating mode
     bindsym $mod+Shift+space floating toggle
 
-    bindsym $mod+l exec swaylock
-
+    bindsym $mod+p exec swaylock
+#
 # Resizing containers:
 mode "resize" {
     bindsym $left resize shrink width 10px
