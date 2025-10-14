@@ -1,4 +1,4 @@
-{ inputs, pkgs, ... }:
+{ inputs, pkgs, username, ... }:
 {
   services.xserver.enable = false;
 
@@ -7,6 +7,17 @@
     QT_QPA_PLATFORM = "wayland";
     XDG_SESSION_TYPE = "wayland";
     XDG_CURRENT_DESKTOP = "sway";
+  };
+  
+  services.greetd = {
+    enable = true;
+    settings = rec {
+      initial_session = {
+        command = "${pkgs.sway}/bin/sway";
+        user = "therocking";  # cámbialo por tu usuario real
+      };
+      default_session = initial_session;
+    };
   };
 
   environment.systemPackages = with pkgs; [

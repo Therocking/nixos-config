@@ -111,7 +111,7 @@ install() {
 
     # Build the system (flakes + home manager)
     echo -e "\nBuilding the system...\n"
-    sudo nixos-rebuild test --flake .#${HOST} --cores 1 --max-jobs 1 --show-trace --option sandbox false --option build-cores 1 --option max-jobs 2
+    sudo nixos-rebuild switch --flake .#${HOST} --cores 1 --max-jobs 1 --show-trace --option sandbox false --option build-cores 1 --option max-jobs 2
 }
 
 main() {
