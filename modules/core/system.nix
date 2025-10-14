@@ -29,6 +29,7 @@
     wget
     git
     wine
+    swww
     picom
     nitrogen
     megasync
