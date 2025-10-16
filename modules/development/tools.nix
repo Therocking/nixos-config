@@ -3,7 +3,7 @@
   environment.systemPackages = with pkgs; [
     # Cloud
     k9s
-    #awscli2
+    awscli
     kubectl
     vagrant
     postman
