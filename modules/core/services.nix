@@ -3,6 +3,17 @@
   services = {
     gvfs.enable = true;
 
+    greetd = {
+	  enable = true;
+	  vt = 1; # tty1
+	  settings = {
+	    default_session = {
+	      command = "${pkgs.greetd.tuigreet}/bin/tuigreet --time --cmd sway";
+	      user = "greeter";
+	    };
+   };
+
+
     gnome = {
       tinysparql.enable = true;
       gnome-keyring.enable = true;

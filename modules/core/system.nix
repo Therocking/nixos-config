@@ -32,11 +32,12 @@
     swww
     picom
     nitrogen
+    ffmpeg
+    mpv
     megasync
     #xfce4-clipman-plugin
     playerctl
     pulseaudio-ctl
-    bat
     #python-psutil
     alacritty
     brave
