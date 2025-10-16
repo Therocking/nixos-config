@@ -12,6 +12,7 @@
 	      user = "greeter";
 	    };
    };
+   };
 
 
     gnome = {
