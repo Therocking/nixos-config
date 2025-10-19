@@ -5,6 +5,8 @@
     k9s
     awscli
     kubectl
+    minikube
+    kind
     vagrant
     postman
 

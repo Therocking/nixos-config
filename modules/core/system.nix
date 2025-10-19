@@ -35,6 +35,7 @@
     ffmpeg
     mpv
     megasync
+    vlc
     #xfce4-clipman-plugin
     playerctl
     pulseaudio-ctl

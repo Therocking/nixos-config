@@ -5,7 +5,7 @@
 
     greetd = {
 	  enable = true;
-	  vt = 1; # tty1
+	  #vt = 1; # tty1
 	  settings = {
 	    default_session = {
 	      command = "${pkgs.greetd.tuigreet}/bin/tuigreet --time --cmd sway";
