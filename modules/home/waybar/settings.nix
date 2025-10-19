@@ -46,7 +46,7 @@ in
         "battery"
         "sway/language"
         "custom/notification"
-        "custom/power-menu"
+        "custom/wlogout"
       ];
 
     clock = {
@@ -131,7 +131,7 @@ in
       tooltip-format = "Keyboard layout";
       format = "<span foreground='#FABD2F'> </span> {}";
       format-en = "US";
-      format-fr = "FR";
+      format-es = "ES";
       # Antes: hyprctl switchxkblayout ...
       on-click = "swaymsg input type:keyboard xkb_switch_layout next";
     };
@@ -166,11 +166,11 @@ in
       escape = true;
     };
 
-    "custom/power-menu" = {
+    "custom/wlogout" = {
       tooltip = true;
-      tooltip-format = "Power menu";
+      tooltip-format = "Wayland power menu";
       format = "<span foreground='${red}'> </span>";
-      on-click = "power-menu";
+      on-click = "wlogout";
     };
   };
 }
