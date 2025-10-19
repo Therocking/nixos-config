@@ -3,6 +3,7 @@
   imports = [
     ./bootloader.nix
     ./hardware.nix
+    ./openssh.nix
     #./xserver.nix
     ./network.nix
     ./nh.nix
