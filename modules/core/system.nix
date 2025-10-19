@@ -45,6 +45,7 @@
     brave
     #lxappearance-gtk3
     eza 
+    openssl
   ];
 
   time.timeZone = "America/Santo_Domingo";
