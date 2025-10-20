@@ -16,5 +16,10 @@
     dotnet-runtime_9
     yarn
     pnpm
+    python3
+    cargo
+
+    # GNU
+    gnumake
   ];
 }
