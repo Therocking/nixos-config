@@ -47,7 +47,7 @@ default_border pixel 1
     bindsym $mod+Shift+c reload
 
     # Screenshots
-    bindsym $mod+s exec grim -g "$(slurp)" "$file" && wl-copy < "$file"
+    bindsym $mod+s exec grim -g "$(slurp)" "$file" | wl-copy
 
 
 # Moving around:
@@ -170,7 +170,5 @@ for_window [app_id="com.github.finefindus.eyedropper"] floating enable
 exec dbus-sway-environment
 exec configure-gtk
 exec systemctl --user import-environment
-
-exec swww ~/Pictures/wallpapers/other/astronaut.jpg
 
 include @sysconfdir@/sway/config.d/*
