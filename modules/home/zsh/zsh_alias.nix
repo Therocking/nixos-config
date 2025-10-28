@@ -21,7 +21,7 @@
       space = "ncdu";
       man = "BAT_THEME='default' batman";
 
-      ls = "eza -la";
+      ls = "eza --icons -la";
       l = "eza --icons  -a --group-directories-first -1";
       ll = "eza --icons  -a --group-directories-first -1 --no-user --long";
       tree = "eza --icons --tree --group-directories-first";

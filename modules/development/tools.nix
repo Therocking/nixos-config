@@ -9,6 +9,8 @@
     kind
     vagrant
     postman
+    terraform
+    cloudflared
 
     # Dev
     vscode
@@ -17,9 +19,15 @@
     yarn
     pnpm
     python3
+    jdk
+    jenkins
+    maven
     cargo
+    clang
+    zig
 
     # GNU
+    ttyd
     gnumake
   ];
 }

@@ -14,6 +14,9 @@
    };
    };
 
+   jenkins.enable = true;
+
+    blueman.enable = true;   
 
     gnome = {
       tinysparql.enable = true;

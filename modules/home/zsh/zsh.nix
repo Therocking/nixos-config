@@ -112,6 +112,7 @@
 
       DISABLE_AUTO_UPDATE=true
       DISABLE_MAGIC_FUNCTIONS=true
+      NIXPKGS_ALLOW_UNFREE=1
       #export "MICRO_TRUECOLOR=1"
 
       setopt sharehistory

@@ -42,6 +42,7 @@ in
       ++ lib.optionals (host == "desktop") [ "disk" ]
       ++ [
         "pulseaudio"
+        "bluetooth"
         "network"
         "battery"
         "sway/language"
@@ -98,6 +99,21 @@ in
       format-linked = "{ifname} (No IP)";
       format-disconnected = "<span foreground='${magenta}'>󰖪 </span>";
     };
+
+    bluetooth = {
+  "on-click" = "./scripts/bluetooth-control";
+  "on-click-right" = "./scripts/rofi-bluetooth";
+  "on-click-middle" = "./scripts/rofi-bluetooth";
+  format = "{icon}";
+  interval = 15;
+  "format-icons" = {
+    on = "<span foreground='#43242B'></span>";
+    off = "<span foreground='#76946A'>󰂲</span>";
+    disabled = "󰂲";
+    connected = "";
+  };
+  "tooltip-format" = "{device_alias} {status}";
+  };
 
     tray = {
       icon-size = 20;

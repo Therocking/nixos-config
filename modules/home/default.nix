@@ -13,7 +13,7 @@
     ./kitty.nix                       # terminal
     ./lazygit.nix
     ./nix-search/nix-search.nix       # TUI to search nixpkgs
-    ./nvim.nix                        # neovim editor
+    # ./nvim.nix                        # neovim editor
     ./scripts/scripts.nix 
     ./rofi/rofi.nix                   # launcher
     ./ssh.nix                         # ssh config

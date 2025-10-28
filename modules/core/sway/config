@@ -16,18 +16,18 @@ exec swww-daemon &
 
 # Colors
 # class                 border  backgr. text    indicator child_border
-client.focused          #999999 #5f676a #999999 #999999   #999999
-client.focused_inactive #999999 #5f676a #999999 #999999   #999999
-client.unfocused        #333333 #222222 #888888 #292d2e   #1f1e1e
-client.urgent           #999999 #5f676a #999999 #999999   #999999
-client.placeholder      #000000 #0c0c0c #ffffff #000000   #0c0c0c
-
-client.background       #ffffff
+# client.focused          #999999 #5f676a #999999 #999999   #999999
+# client.focused_inactive #999999 #5f676a #999999 #999999   #999999
+# client.unfocused        #333333 #222222 #888888 #292d2e   #1f1e1e
+# client.urgent           #999999 #5f676a #999999 #999999   #999999
+# client.placeholder      #000000 #0c0c0c #ffffff #000000   #0c0c0c
+#
+# client.background       #ffffff
 
 default_border pixel 1
 
 # Wallpaper
-#output * bg ~/Pictures/wallpapers/other/astronaut.jpg fill
+# output * bg ~/Pictures/wallpapers/other/astronaut.jpg fill
 
 # Key bindings
     # Start a terminal
@@ -47,7 +47,7 @@ default_border pixel 1
     bindsym $mod+Shift+c reload
 
     # Screenshots
-    bindsym $mod+s exec grim -g "$(slurp)" "$file" | wl-copy
+    bindsym $mod+s exec grim -g "$(slurp)" "$file" | copy
 
 
 # Moving around:
@@ -92,8 +92,8 @@ bindsym XF86AudioRaiseVolume exec swayosd-client --output-volume +10 --max-volum
 bindsym XF86AudioLowerVolume exec swayosd-client --output-volume -10
 
 # Brightness
-bindsym XF86MonBrightnessDown exec brightnessctl s $(( $(brightnessctl g) + 6476.4))
-bindsym XF86MonBrightnessUp exec brightnessctl s $(( $(brightnessctl g) - 6476.4))
+bindsym XF86MonBrightnessUp exec brightnessctl s $(( $(brightnessctl g) + 6476.4))
+bindsym XF86MonBrightnessDown exec brightnessctl s $(( $(brightnessctl g) - 6476.4))
 
 # Volume
 bindsym XF86AudioMute exec 'pulsemixer --toggle-mute'
@@ -171,4 +171,4 @@ exec dbus-sway-environment
 exec configure-gtk
 exec systemctl --user import-environment
 
-include @sysconfdir@/sway/config.d/*
+include @sysonfdir@/sway/config.d/*
